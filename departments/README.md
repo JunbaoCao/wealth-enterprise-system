@@ -1,21 +1,14 @@
-# Departments
+# 六部 · Six Ministries
 
-Each department is an independent GitHub repo wired together by this master repo.
-A department contains **sub-repos**: one or more **agent personas (souls)** and their **skills** (small DeepSeek-Harness-compatible plugins), plus the department's own **business data repos** (e.g. info-index).
+每部都是一套独立仓库，可在总仓串起来协同。Each ministry is an independent repo wired together by this master repo.
 
-## Work Department (干活部门) · agent 仓库
-Holds a family of sub-repos: different **agent personas (souls)** and different **skills**.
+| 部 | 仓库 | 干什么 |
+|----|------|--------|
+| 吏部 (Libu) | [wealth-info-index](https://github.com/JunbaoCao/wealth-info-index) | 选贤 · 全网公开数据情报搜集（全球 → 分省市区），每日带日期汇总 |
+| 户部 (Hubu) | [wealth-agent](https://github.com/JunbaoCao/wealth-agent) | 户籍 · 了解你的电脑（OS/硬件/时间/路径/语言运行时/编码），不报错 |
+| 礼部 (Lubu) | [device-sentinel](https://github.com/JunbaoCao/device-sentinel) | 礼仪 · 后台守护、自愈、日志 |
+| 兵部 (Bingbu) | （待建） | 征伐 · 自动化任务、批量处理、脚本兵团 |
+| 刑部 (Xingbu) | （待建） | 律令 · 规则校验、合规检查、数据红线 |
+| 工部 (Gongbu) | （待建） | 营造 · 造工具、造 skill、造新 agent 灵魂 |
 
-| Sub-repo | Repo | Role |
-|----------|------|------|
-| agent 框架 | [wealth-device-inspector](https://github.com/JunbaoCao/wealth-device-inspector) | One-click machine audit (OS/hardware/time/paths/language-runtime) + RAG |
-| 后台守护 | [device-sentinel](https://github.com/JunbaoCao/device-sentinel) | Background guardian & self-healing |
-| agent 人格/灵魂 | agent-SOUL-* | (to add) individual agent personas / souls |
-| skill 小插件 | skill-* | (to add) individual DeepSeek-Harness-compatible skills |
-
-## Learning Department (学习部门) · info-index 仓库
-Authority-source intelligence collection. Output is organized **worldwide → by country/region → by province/city/autonomous region**, in **English**. Every `.xlsx` / `.md` summary carries a **date**.
-
-| Sub-repo | Repo | Role |
-|----------|------|------|
-| info-index | [wealth-info-index](https://github.com/JunbaoCao/wealth-info-index) | Authority-source intelligence collection (world → region → province/city), dated daily summary |
+> 每建一个新部 = 建一个独立仓库，在此登记，并在总白皮书加一节。

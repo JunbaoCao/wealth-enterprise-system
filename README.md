@@ -1,53 +1,45 @@
-# wealth-enterprise-system · Wealth Enterprise System (Master)
+# Wealth · Three Departments & Six Ministries
 
-[中文](README.zh.md) | **English**
+**English** | [中文](README.zh.md) | [Master Whitepaper](docs/master-whitepaper-v1.4.md)
 
-**Wealth Enterprise System** — one system, many departments. This is the **master repository**: it only holds the **navigation / master whitepaper** and wires up each **department repo** as a separate GitHub project.
-
-> **Architecture**: a meta-repo that points to each department's own repo. Each department is a self-contained, independently-runnable agent-framework. The master repo is the glue that makes them collaborate.
+**Wealth** master repository. The ancients governed an empire with *Three Departments and Six Ministries*; I govern my own AI-agent system the same way — one system, three departments preside, six ministries each do their own job. Each ministry is an independent repo that runs alone yet cooperates.
 
 **License: MIT · Master whitepaper: v1.4**
 
 ---
 
-## The System
+## Three Departments (the core, set the rules)
 
-```
-wealth-enterprise-system (this master repo)
-├── README.md              ← this navigation
-├── README.zh.md
-├── docs/
-│   └── master-whitepaper-v1.4.md   ← single source of truth
-└── departments/           ← links to each department repo
-    ├── info-index/        → JunbaoCao/wealth-info-index        (info-retrieval business)
-    ├── device-inspector/  → JunbaoCao/wealth-agent             (device/agent engineering)
-    └── ... (more to come)
-```
+| Department | Role |
+|------------|------|
+| **Zhongshu (中书)** | Issue — the master whitepaper (single source of truth): all rules, naming, workflow |
+| **Menxia (门下)** | Review — audit, correct, roll back; keep agents from overstepping |
+| **Shangshu (尚书)** | Execute — governs the six ministries, gets work done |
 
-## Departments
+## Six Ministries (business, each an independent repo)
 
-| Department | Repo | What it does | Status |
-|-----------|------|--------------|--------|
-| **info-index** (信息检索) | [JunbaoCao/wealth-info-index](https://github.com/JunbaoCao/wealth-info-index) | Authority-source intelligence collection (worldwide, per-region), daily .md summary | active |
-| **device-inspector** (设备监察) | [JunbaoCao/wealth-agent](https://github.com/JunbaoCao/wealth-agent) | One-click machine audit (OS/hardware/time/paths/language-runtime) + RAG | active |
-| **sentinel** (守护) | [JunbaoCao/device-sentinel](https://github.com/JunbaoCao/device-sentinel) | Background guardian & self-healing | active |
+| Ministry | Repo | What it does |
+|----------|------|--------------|
+| **Libu (吏)** | wealth-info-index | Talent/scouts — public-data intelligence worldwide → by region, dated daily summary |
+| **Hubu (户)** | wealth-agent | Household — know your own machine (OS/hardware/time/paths/runtime/encoding), no errors |
+| **Lubu (礼)** | device-sentinel | Rites — background guardian, self-healing, logs |
+| **Bingbu (兵)** | (TBD) | Warfare — automation, batch jobs, script armies |
+| **Xingbu (刑)** | (TBD) | Justice — rule-check, compliance, data red-lines |
+| **Gongbu (工)** | (TBD) | Works — build tools, skills, new agent souls |
 
-> More departments will be added and wired in here over time.
+> Each new ministry = a new independent repo, registered here, plus a section in the master whitepaper.
 
-## How the departments collaborate
+## Master Whitepaper
 
-Each department is an independent repo that can run on its own. The master repo:
-- holds the **master whitepaper** (the single source of truth for rules/naming/workflow),
-- **links** each department so a user can `git clone` any of them,
-- documents how the departments **coordinate** (shared naming, data flow, RAG, guardian).
+[master-whitepaper-v1.4.md](docs/master-whitepaper-v1.4.md) — the single source of truth. Every ministry, every agent reads it before starting work.
 
 ## Quick start
 
-Clone the master, then clone any department you need:
 ```bash
 git clone https://github.com/JunbaoCao/wealth-enterprise-system.git
-git clone https://github.com/JunbaoCao/wealth-info-index.git
-git clone https://github.com/JunbaoCao/wealth-agent.git
+git clone https://github.com/JunbaoCao/wealth-info-index.git   # Libu
+git clone https://github.com/JunbaoCao/wealth-agent.git        # Hubu
+git clone https://github.com/JunbaoCao/device-sentinel.git     # Lubu
 ```
 
 ## License

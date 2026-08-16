@@ -1,53 +1,45 @@
-# wealth-enterprise-system · 威尔思企业系统（总仓）
+# 威尔思 · 三省六部
 
-**English** | [中文](README.zh.md)
+**English** | [中文](README.zh.md) | [总白皮书](docs/master-whitepaper-v1.4.md)
 
-**威尔思企业系统** —— 一个系统，多个部门。这是**总仓库**：只放**导航 / 总白皮书**，并把每个**部门仓库**作为独立的 GitHub 项目串起来。
-
-> **架构**：总仓是指针，指向各部门的独立仓库。每个部门都是自包含、可独立运行的 agent 框架。总仓是让它们协同的胶水。
+**威尔思（Wealth）** 的总仓库。古人以三省六部治天下，我以三省六部治自己的 AI 智能体系统——一个系统，三省统摄，六部各司其职，每个部都是一套独立仓库，可独立运行又协同配合。
 
 **开源协议：MIT · 总白皮书：v1.4**
 
 ---
 
-## 系统
+## 三省（中枢，定总纲）
 
-```
-wealth-enterprise-system（本总仓）
-├── README.md              ← 本导航
-├── README.zh.md
-├── docs/
-│   └── master-whitepaper-v1.4.md   ← 唯一真源（总白皮书）
-└── departments/           ← 指向各部门仓库
-    ├── info-index/        → JunbaoCao/wealth-info-index        （信息检索业务）
-    ├── device-inspector/  → JunbaoCao/wealth-agent             （设备/智能体工程）
-    └── ... （后续扩容）
-```
+| 省 | 职责 |
+|----|------|
+| **中书省** | 出令——总白皮书（架构真源），一切规则、命名、工作流的源头 |
+| **门下省** | 审核——审查、纠错、回退，保证智能体不越界、不乱改 |
+| **尚书省** | 执行——统管六部，落地干活 |
 
-## 各部门
+## 六部（具体业务，各是独立仓库）
 
-| 部门 | 仓库 | 干什么 | 状态 |
-|------|------|--------|------|
-| **info-index**（信息检索） | [JunbaoCao/wealth-info-index](https://github.com/JunbaoCao/wealth-info-index) | 权威来源情报搜集（全球、分省市区），每日汇总 .md | active |
-| **device-inspector**（设备监察） | [JunbaoCao/wealth-agent](https://github.com/JunbaoCao/wealth-agent) | 一键机器审计（OS/硬件/时间/路径/语言运行时）+ RAG | active |
-| **sentinel**（守护） | [JunbaoCao/device-sentinel](https://github.com/JunbaoCao/device-sentinel) | 后台守护与自愈 | active |
+| 部 | 仓库 | 干什么 |
+|----|------|--------|
+| **吏部** | wealth-info-index | 选贤——全网公开数据情报搜集（全球 → 分省市区），每日带日期汇总 |
+| **户部** | wealth-agent | 户籍——了解你的电脑（系统/硬件/时间/路径/语言运行时/编码），不报错 |
+| **礼部** | device-sentinel | 礼仪——后台守护、自愈、日志，让系统体面不出错 |
+| **兵部** | （待建） | 征伐——自动化任务、批量处理、脚本兵团 |
+| **刑部** | （待建） | 律令——规则校验、合规检查、数据红线 |
+| **工部** | （待建） | 营造——造工具、造 skill、造新 agent 灵魂 |
 
-> 后续部门会继续加进总仓并串起来。
+> 每建一个新部 = 建一个独立仓库，在此登记，并在总白皮书加一节。
 
-## 部门如何协作
+## 总白皮书
 
-每个部门都是可独立运行的仓库。总仓：
-- 放**总白皮书**（规则/命名/工作流的唯一真源），
-- **链接**每个部门，方便 `git clone` 任一个，
-- 说明部门如何**协同**（共享命名、数据流、RAG、守护）。
+[master-whitepaper-v1.4.md](docs/master-whitepaper-v1.4.md) —— 唯一的源。任何部、任何 agent 开工前先读它。
 
 ## 快速开始
 
-克隆总仓，再克隆你需要的部门：
 ```bash
 git clone https://github.com/JunbaoCao/wealth-enterprise-system.git
-git clone https://github.com/JunbaoCao/wealth-info-index.git
-git clone https://github.com/JunbaoCao/wealth-agent.git
+git clone https://github.com/JunbaoCao/wealth-info-index.git   # 吏部
+git clone https://github.com/JunbaoCao/wealth-agent.git        # 户部
+git clone https://github.com/JunbaoCao/device-sentinel.git     # 礼部
 ```
 
 ## 开源协议
